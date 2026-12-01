@@ -33,7 +33,7 @@
 | [Учёт ресурсов](docs/requirements/accounting.md) | ПЗ-УЧ | Письмеров Кирилл |
 | [Права доступа](docs/requirements/access-rights.md) | ПЗ-ПРВ | Александр |
 | [База знаний](docs/requirements/knowledge-base.md) | ПЗ-БЗ | Мигунов Михаил |
-| [Оповещения о работах](docs/requirements/notifications.md) | ПЗ-УВД | Богомолов Арсений |
+| [Предупреждения о работах](docs/requirements/notifications.md) | ПЗ-УВД | Богомолов Арсений |
 | [Обслуживание и внедрение сервисов](docs/requirements/maintenance.md) | ПЗ-РР | Байбурин Марсель |
 | [Свободные мощности сервисов](docs/requirements/capacity.md) | ПЗ-МОЩ | Курышкин Иван |
 
