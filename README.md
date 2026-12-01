@@ -30,7 +30,7 @@
 | Документ | Обозначение | Автор |
 |---|---|---|
 | [Общая часть](docs/requirements/problem-statement.md) | ПЗ | Косолапов Руслан |
-| [Учёт ресурсов и сервисов](docs/requirements/accounting.md) | ПЗ-УЧ | Письмеров Кирилл |
+| [Учёт ресурсов](docs/requirements/accounting.md) | ПЗ-УЧ | Письмеров Кирилл |
 | [Права доступа](docs/requirements/access-rights.md) | ПЗ-ПРВ | Александр |
 | [База знаний](docs/requirements/knowledge-base.md) | ПЗ-БЗ | Мигунов Михаил |
 | [Оповещения о работах](docs/requirements/notifications.md) | ПЗ-УВД | Богомолов Арсений |
